@@ -100,7 +100,6 @@ Go                       11 mins             ░░░░░░░░░░░�
 
 🐱‍💻 Projects: 
 web.strafe.chat          6 hrs 17 mins       ███████████████░░░░░░░░░░   59.67 % 
-fansly-live-downloader   1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
 Functious-Fluxer         1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
 StrafeChat               55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
 Mod Manager              35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
