@@ -84,7 +84,7 @@ Includes reaction roles, live polls, giveaways, tags, temp channels, and more.
 ## Random Statistics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C997%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C040%20hrs%2013%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -92,17 +92,18 @@ Includes reaction roles, live polls, giveaways, tags, temp channels, and more.
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-TypeScript               5 hrs 40 mins       █████████████░░░░░░░░░░░░   53.82 % 
-Other                    2 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   20.67 % 
-JavaScript               1 hr 50 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
-Python                   22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
-Go                       11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+TypeScript               3 hrs 44 mins       ██████████░░░░░░░░░░░░░░░   39.55 % 
+JavaScript               3 hrs 30 mins       █████████░░░░░░░░░░░░░░░░   37.10 % 
+Python                   56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
+JSON                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
+HTML                     22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
 
 🐱‍💻 Projects: 
-web.strafe.chat          6 hrs 17 mins       ███████████████░░░░░░░░░░   59.67 % 
-Functious-Fluxer         1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
-StrafeChat               55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
-Mod Manager              35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
+Functious-Strafe         1 hr 53 mins        █████░░░░░░░░░░░░░░░░░░░░   19.99 % 
+web.strafe.chat          1 hr 40 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
+Functious-Website        1 hr 33 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
+Functious-Fluxer         1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
+website                  1 hr 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -124,5 +125,5 @@ SCSS                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/10/2026 21:46:17 UTC
+ Last Updated on 05/12/2026 00:30:49 UTC
 <!--END_SECTION:waka-->
