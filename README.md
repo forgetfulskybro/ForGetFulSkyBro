@@ -92,18 +92,18 @@ Includes reaction roles, live polls, giveaways, tags, temp channels, and more.
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-TypeScript               2 hrs 37 mins       ██████████░░░░░░░░░░░░░░░   40.83 % 
-JavaScript               2 hrs 29 mins       ██████████░░░░░░░░░░░░░░░   38.77 % 
-Python                   56 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
-YAML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
-JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+TypeScript               2 hrs 35 mins       █████████████░░░░░░░░░░░░   52.51 % 
+JavaScript               1 hr 57 mins        ██████████░░░░░░░░░░░░░░░   39.86 % 
+YAML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
+JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
+Docker                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
 
 🐱‍💻 Projects: 
-Functious-Strafe         1 hr 53 mins        ███████░░░░░░░░░░░░░░░░░░   29.49 % 
-website                  1 hr 8 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Functious-Website        52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
-Unknown Project          47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
-Functious-Fluxer         43 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.21 % 
+Functious-Strafe         1 hr 53 mins        ██████████░░░░░░░░░░░░░░░   38.51 % 
+website                  1 hr 8 mins         ██████░░░░░░░░░░░░░░░░░░░   23.05 % 
+Functious-Website        49 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
+web.strafe.chat          40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+vps-api                  11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -125,5 +125,5 @@ SCSS                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 06:10:51 UTC
+ Last Updated on 09/12/2026 03:50:56 UTC
 <!--END_SECTION:waka-->
