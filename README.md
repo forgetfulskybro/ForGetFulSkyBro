@@ -84,7 +84,7 @@ Includes reaction roles, live polls, giveaways, tags, temp channels, and more.
 ## Random Statistics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C054%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C055%20hrs%2015%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -92,18 +92,18 @@ Includes reaction roles, live polls, giveaways, tags, temp channels, and more.
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-JavaScript               2 hrs 24 mins       ██████████████░░░░░░░░░░░   56.48 % 
-TypeScript               1 hr 45 mins        ██████████░░░░░░░░░░░░░░░   41.31 % 
-jsonc                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
-CSS                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+JavaScript               2 hrs 44 mins       ███████████████░░░░░░░░░░   58.03 % 
+TypeScript               1 hr 52 mins        ██████████░░░░░░░░░░░░░░░   39.60 % 
+jsonc                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
+CSS                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
 
 🐱‍💻 Projects: 
-Functious-Strafe         2 hrs 14 mins       █████████████░░░░░░░░░░░░   52.62 % 
-website                  1 hr 1 min          ██████░░░░░░░░░░░░░░░░░░░   23.87 % 
-Functious-Website        45 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.68 % 
-Unknown Project          7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-Functious-Fluxer         7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
+Functious-Strafe         2 hrs 29 mins       █████████████░░░░░░░░░░░░   52.45 % 
+Functious-Website        1 hr 4 mins         ██████░░░░░░░░░░░░░░░░░░░   22.59 % 
+website                  50 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.67 % 
+Functious-Fluxer         13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.75 % 
+Unknown Project          7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -125,5 +125,5 @@ SCSS                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 23:50:06 UTC
+ Last Updated on 30/12/2026 23:52:15 UTC
 <!--END_SECTION:waka-->
